@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "ss4",
-    "slug": "ss4",
+    "name": "ss04",
+    "slug": "ss04",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "ss4",
+    "scheme": "ss04",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
